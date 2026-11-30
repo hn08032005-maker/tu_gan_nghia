@@ -7,13 +7,13 @@ const PRESET_GROUPS = {
     tip: '发现 = tìm ra cái đã có hoặc nhận ra sự thật. 发觉 = cảm nhận, phát hiện (thường là điều kín đáo, tâm lý, vấn đề). 发明 = tạo ra cái mới chưa từng có.',
     words: [
       W('发现','fāxiàn','phát hiện, tìm ra','看到或知道以前不知道的事物或情况。','Nhận ra sự vật, hiện tượng vốn tồn tại nhưng chưa từng biết tới.','问题、秘密、规律、现象、线索','发现问题、发现规律、新发现、被发现','Nhấn mạnh kết quả nhận biết khách quan hoặc phát minh khoa học/thực tế.','Khoa học, điều tra, công việc, đời sống.','Dùng nhầm với 发明 khi nói về vật chế tạo mới hoàn toàn.','发现 + tân ngữ / 从中发现…','考古队在遗址中发现了一批古代文物。','Đoàn khảo cổ phát hiện một loạt cổ vật tại di chỉ.'),
-      W('发觉','fājué','nhận ra, phát giác','开始注意到（某种情况或情绪，多指不好的或隐蔽的）。','Nhận thấy âm thầm một tình huống, thái độ hoặc vấn đề thường khó nhận ra ngay.','不对劲、变化、情绪、意图、缺点','发觉不对、逐渐发觉、毫无发觉',' thiên về cảm nhận chủ quan, tinh tế, hay đi với trạng thái tâm lý hoặc dấu hiệu bất thường.','Tâm lý, quan hệ, tình huống ngầm hiểu.','Ít dùng cho phát hiện khoa học hay đồ vật cụ thể như 发现.','发觉 + (不对/情况/…)','她渐渐发觉周围人的态度有些冷淡。','Cô dần nhận ra thái độ của những người xung quanh có phần lạnh nhạt.'),
+      W('发觉','fājué','nhận ra, phát giác','开始注意到（某种情况或情绪，多指不好的或隐蔽的）。','Nhận thấy âm thầm một tình huống, thái độ hoặc vấn đề thường khó nhận ra ngay.','不对劲、变化、情绪、意图、缺点','发觉不对、逐渐发觉、毫无发觉','Thiên về cảm nhận chủ quan, tinh tế, hay đi với trạng thái tâm lý hoặc dấu hiệu bất thường.','Tâm lý, quan hệ, tình huống ngầm hiểu.','Ít dùng cho phát hiện khoa học hay đồ vật cụ thể như 发现.','发觉 + (不对/情况/…)','她渐渐发觉周围人的态度有些冷淡。','Cô dần nhận ra thái độ của những người xung quanh có phần lạnh nhạt.'),
       W('发明','fāmíng','phát minh','创造出前所未有的事物或方法。','Tạo ra vật thể, công cụ hoặc phương pháp mới chưa từng có trước đó.','技术、机器、方法、工具、专利','发明专利、重大发明、独立发明','Nhấn mạnh tính sáng tạo ra cái mới hoàn toàn, khác với 发现 (tìm ra cái đã có).','Công nghệ, khoa học, kỹ thuật, lịch sử sáng chế.','Không dùng cho việc phát hiện quy luật tự nhiên hay bí mật có sẵn (dùng 发现).','发明 + (了/出) + 新事物','造纸术是中国古代重要的发明之一。','Kỹ thuật làm giấy là một trong những phát minh quan trọng của Trung Quốc cổ đại.')
     ],
     sents: [
       SN('工程师在测试时及时发现了系统的漏洞。','Gōngchéngshī zài cèshì shí jíshí fāxiànle xìtǒng de lòudòng.','Kỹ sư kịp thời phát hiện lỗ hổng của hệ thống khi kiểm thử.','发现','Lỗ hổng hệ thống vốn có sẵn, cần được nhận ra và xử lý.'),
       SN('他敏锐地发觉会议室里的气氛有些紧张。','Tā mǐnruì de fājué huìyìshì lǐ de qìfēn yǒuxiē jǐnzhāng.','Anh nhạy bén nhận ra không khí trong phòng họp có phần căng thẳng.','发觉','Không khí căng thẳng là dấu hiệu tinh tế, cảm nhận qua quan sát.'),
-      SN('屠呦呦因发现青蒿素而获得诺贝尔奖。','Tú Yōuyōu yīn fāxiàn qīnghāosù ér huòdé Nuòbèi'ěrjiǎng.','Đồ U U giành giải Nobel nhờ phát hiện ra thanh hao tố.','发现','Thanh hao tố là hợp chất có trong tự nhiên, được tìm ra chứ không tạo mới từ hư không.'),
+      SN('屠呦呦因发现青蒿素而获得诺贝尔奖。',"Tú Yōuyōu yīn fāxiàn qīnghāosù ér huòdé Nuòbèi'ěrjiǎng.",'Đồ U U giành giải Nobel nhờ phát hiện ra thanh hao tố.','发现','Thanh hao tố là hợp chất có trong tự nhiên, được tìm ra chứ không tạo mới từ hư không.'),
       SN('爱迪生一生有过许多重要的发明。','Àidíshēng yìshēng yǒuguò xǔduō zhòngyào de fāmíng.','Edison cả đời có nhiều phát minh quan trọng.','发明','Thiết bị/sáng chế mới chưa từng tồn tại trước đó.'),
       SN('直到离开那座城市，她才发觉自己已经爱上了这里。','Zhídào líkāi nà zuò chéngshì, tā cái fājué zìjǐ yǐjīng àishàngle zhèlǐ.','Mãi đến khi rời thành phố ấy, cô mới nhận ra mình đã yêu nơi đây.','发觉','Cảm xúc nội tâm dần bộc lộ, nhận thức muộn màng.')
     ]
@@ -118,7 +118,7 @@ function newAI() {
   if (AI_BUSY) return;
   const savedKey = localStorage.getItem(AI_KEY_STORAGE) || '';
   $('dlg').innerHTML = `<h2>Tạo nhóm từ vựng</h2>
-<p class="mu">Chạy trực tiếp trên tệp tải về: nếu có Gemini API Key sẽ gọi AI tạo chi tiết; nếu để trống sẽ tạo khung phân tích & mẫu cục bộ ngay lập tức (hoặc nhập tên nhóm có sẵn như <code>发现、发觉、发明</code>).</p>
+<p class="mu">Chạy trực tiếp trên tệp tải về: nếu có Gemini API Key sẽ gọi AI tạo chi tiết; nếu để trống sẽ tạo khung phân tích &amp; mẫu cục bộ ngay lập tức (hoặc nhập tên nhóm có sẵn như 发现、发觉、发明).</p>
 <div class="fg">
   <label>Nhóm từ cần phân tích * (ngăn cách bằng dấu phẩy hoặc dấu 、)<input id="ai_name" placeholder="Ví dụ: 发现、发觉、发明"></label>
   <label>Chủ đề<input id="ai_topic" placeholder="Ví dụ: Động từ nhận thức HSK 5"></label>
@@ -210,4 +210,4 @@ async function regen(gid, kind) {
 
 load();
 render();
-</script></body></html>
+</script>
